@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-todo-001",
+    "title": "Complete assignment submission",
+    "createdAt": "2026-04-25T06:30:00.000Z"
+  },
+  {
+    "id": "sample-todo-002",
+    "title": "Review frontend and backend folders",
+    "createdAt": "2026-04-25T06:45:00.000Z"
+  }
+]
